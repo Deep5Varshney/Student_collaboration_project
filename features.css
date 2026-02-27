@@ -1,0 +1,240 @@
+*{
+    margin:0;
+    padding:0;
+}
+.info1{
+    margin:1rem  0 0 4rem;
+}
+.head1{
+    font-family: "Edu AU VIC WA NT Hand", cursive;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size:35px;
+    margin:2rem  0 0.5rem 4rem;
+}
+
+.conatiner1{
+    display:flex;
+}
+.box1{
+    height:190px;
+    width:25%;
+    border:2px solid #a3d421;
+    margin: 0 1rem  0 4rem;
+    border-radius:7px;
+    background-color: #ecf0f1;
+}
+.box2{
+    border:2px solid #341f97;
+}
+.box3{
+    border:2px solid #e74c3c;
+}
+.id1{
+    background-color: #341f97;
+    width:99.8%;
+    height:10px;
+    border:1px solid transparent;
+    border-radius: 7px 7px 0 0px;
+}
+.id2{
+    background-color: #e74c3c;;
+    width:99.8%;
+    height:10px;
+    border:1px solid transparent;
+    border-radius: 7px 7px 0 0px;   
+}
+.box1 h3{
+    margin:1rem 0 0.3rem 0.7rem; 
+}
+.box1 p{
+    margin-left:6rem;
+    position:absolute;
+    top:22%;
+    left:10%;
+    text-align: center;
+}
+.box-color{
+    width:99.8%;
+    height:10px;
+    border:1px solid transparent;
+    border-radius: 7px 7px 0 0px;
+    background-color:#a3d421;
+}
+.icon-text{
+    display:flex;
+    z-index:100;
+}
+.icon-circle{
+    width:21%;
+    height:78px;
+    border:1px solid black;
+    border-radius: 50px;
+    margin:1rem;
+}
+.news{
+    font-size:40px;
+    margin:1.2rem 0 0 1.1rem;
+}
+.award{
+    margin-left:1.5rem;
+}
+.box1 button{
+    margin:0.8rem 0 0 4rem;
+    padding:0.5rem;
+    width:60%;
+    background-color: #a3d421;
+    outline: none;
+    border: none;
+    border-radius:10px 0 10px 0;
+    font-size: 17px;;
+}
+.abs1, .abs2{
+  margin:0.4rem 0 0 7rem; 
+  position:absolute;
+  top:22%;
+  font-weight: normal;
+  font-size: 17px;
+  text-align: center;
+}
+.abs2{
+    top:63%;
+    margin-left:6.5rem
+}
+.box2 button{
+    background-color: #341f97;
+    color:white;
+}
+.box3 .h3{
+    width:72%;
+}
+.box3 button{
+    background-color: #e74c3c;
+    color:#ecf0f1;
+}
+.info2{
+    width:90%;
+    margin:0 0 4rem 4.5rem;
+}
+.textbox-1, .textbox-2, .textbox-3,.textbox-4{
+    width:100%;
+    height:125px;
+    border:1px solid black;
+    margin-bottom:0.6rem;
+    border-radius: 10px;
+}
+.textbox-1{
+    background-color:#3498db;
+    border:1px solid #341f97;
+}
+.textbox-1 h2, .textbox-2 h2, .textbox-3 h2{
+    margin: 0.7rem  0 0 2rem;
+    color:#ecf0f1;
+    font-size:40px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.textbox-1 h5, .textbox-2 h5, .textbox-3 h5{
+    margin: 0.3rem  0 0 4rem;
+    font-size:20px;
+}
+.textbox-1 img, .textbox-4 img{
+    position:absolute;
+    top:96.9%;
+    left:39.8%;
+    height:125px;
+    width:55%;
+    border-radius:10px;
+}
+.textbox-1 button, .textbox-2 button, .textbox-3 button, .textbox-4 button, .textBox-1 button, .textBox-2 button, .textBox-3 button{
+    margin:0.3rem 0 0 14rem;
+    padding:0.3rem;
+    width:10%;
+    border-radius:10px 0 10px 0;
+    background-color: #341f97;
+    border:none;
+    color:#ecf0f1
+}
+.text-head h2{
+    font-size: 35px;
+    color:#a3d421;
+    margin-top:0.2rem
+}
+.textbox-2 h5{
+    font-size:18px;
+    color:#341f97;
+    margin: 0rem 0 0 6rem;
+}
+.textbox-2{
+    background-image: url(./Screenshot\ 2024-08-05\ 175531.png);
+    border:2px solid #a3d421;
+}
+
+.textbox-2 button{
+    background-color: #a3d421;
+    width:20%;
+    position:absolute;
+    top:117.5%;
+    left:36%;
+    padding:0.5rem 0.3rem;
+}
+.textbox-3 {
+    background-image: url(./Screenshot\ 2024-08-05\ 181445.png);
+    background-repeat: no-repeat; 
+    background-size: cover;
+}
+.textbox-3 h5{
+    color:#f1c40f;
+}
+.textbox-4 img{
+    top:153.2%;
+    left:4.8%;
+}
+.textbox-4{
+    background-color: #bdc3c7;
+    border:2px solid #341f97;
+}
+.textbox-4 h2{
+    margin-left: 55rem;
+    margin-top: 1rem;
+    color:#ecf0f1;
+    font-size:30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.textbox-4 h5{
+    margin-left:55rem;
+    margin-top:0.5rem;
+    font-size: 15px;
+}
+.textbox-4 button{
+    margin-left:65rem;
+    margin-top:0.8rem
+}
+.info3{
+    display: flex;
+}
+.info3 .textBox-1, .info3 .textBox-2, .info3 .textBox-3{
+    width:30%;
+    height:200px;
+    border:1px solid black;
+    margin: 0 0rem 0 2.2rem;
+    border-radius:0px 10px 0px 10px;
+    background-color: #ecf0f1;
+    border:2px solid #f1c40f;
+    z-index:-1;
+}
+.textBox-1 h2, .textBox-2 h2, .textBox-3 h2{
+    margin:1rem 0 0 2rem;
+    font-size: 30px;
+}
+.textBox-1 h4, .textBox-2 h4, .textBox-3 h4{
+    margin:1rem 0 0 2rem;
+    text-align: center;
+}
+.textBox-1 button, .textBox-2 button, .textBox-3 button{
+    margin:1rem 0 0 10rem;
+    width:30%;
+    padding:1rem;
+    background-color:#f1c40f;
+    color:black;
+}   
